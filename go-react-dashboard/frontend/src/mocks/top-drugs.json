@@ -1,0 +1,7 @@
+[
+  {"drug_id":1,"drug_name":"Aspirin","total":25,"physician_id":1,"patient_id":1,"date":"2025-10-01"},
+  {"drug_id":2,"drug_name":"Amoxicillin","total":40,"physician_id":1,"patient_id":2,"date":"2025-10-02"},
+  {"drug_id":3,"drug_name":"Metformin","total":30,"physician_id":2,"patient_id":3,"date":"2025-10-02"},
+  {"drug_id":1,"drug_name":"Aspirin","total":20,"physician_id":1,"patient_id":2,"date":"2025-09-20"},
+  {"drug_id":4,"drug_name":"Lisinopril","total":50,"physician_id":2,"patient_id":3,"date":"2025-09-15"}
+]

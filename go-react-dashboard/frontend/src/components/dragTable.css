@@ -1,0 +1,29 @@
+/* Center table content */
+.center-cell {
+  text-align: center;
+  vertical-align: middle;
+  padding: 8px;
+}
+
+/* Optional: table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: Arial, sans-serif;
+}
+
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+
+table th {
+  background-color: #f3f3f3;
+  font-weight: bold;
+  text-align: center;
+}
+
+table tr:nth-child(even) {
+  background-color: #fafafa;
+}
